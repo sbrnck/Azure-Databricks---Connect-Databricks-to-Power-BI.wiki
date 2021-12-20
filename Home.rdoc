@@ -1,0 +1,9 @@
+
+===  Azure-Databricks Connect Databricks to Power-BI
+ Criar um workspace do Azure Databricks
+*   Na home do Azure procure por DATABRICKS 
+*   Criar um workspace 
+*   Assim que criado, iniciar o Workspace 
+  Create cluster
+
+
